@@ -298,12 +298,12 @@ const MALAGA = {
   // Un solo turno rotatorio. Plantilla de 2027: 242 teleasistentes (antes R1 e iR1 98, fijos discontinuos 22,
   // M2 46, M1 27, T1 27, T2 17 y continuo 5) y 24 supervisores (orientativo: no hay cuadrante de supervisión).
   grupos: [
-    grupo('ta', 'TA', 'Turno rotatorio común', 'TA', 242, ROTATORIO_COMUN, { horasObjetivo: 1494.5 }),
-    grupo('sup', 'SUP', 'Turno rotatorio común (supervisión)', 'SUP', 24, [], { patronDe: 'ta', horasObjetivo: 1494.5 }),
+    grupo('ta', 'TA', 'Turno rotatorio común', 'TA', 242, ROTATORIO_COMUN, { horasObjetivo: 1480.5 }),
+    grupo('sup', 'SUP', 'Turno rotatorio común (supervisión)', 'SUP', 24, [], { patronDe: 'ta', horasObjetivo: 1480.5 }),
     // Refuerzo de verano: con el patrón de fines de semana 2 + 1 no llega la plantilla para los fines de semana de
     // julio a septiembre (vacaciones). 35 personas del 21-jun al 30-sep dejan casi cubiertos los mínimos.
     // Condiciones propias, más flexibles: sin el patrón de fines de semana ni sus topes, y sin vacaciones.
-    grupoFD(PERIODOS_FD_MALAGA(), { horasObjetivo: 1494.5 }),
+    grupoFD(PERIODOS_FD_MALAGA(), { horasObjetivo: 1480.5 }),
   ],
   // Mínimos de Málaga desde el 15-10-2026: punta 09:45-14:30, tarde 16:45-19:45 y noche.
   // Solapes y horas de entrada que rotan (Parámetros › Turnos). De ejemplo, desactivada: los miércoles de una de

@@ -1,6 +1,6 @@
 {
- "guardado": "2026-12-06T10:48:24.801Z",
- "nota": "Modelos 1, 2 y 3 (días de 7 h 15, 7 h 30 y 8 h) en Sevilla y Málaga",
+ "guardado": "2026-12-06T10:49:14.045Z",
+ "nota": "Málaga: horas anuales 1.480,5 (como Sevilla)",
  "config": {
   "version": 2,
   "appMin": 3,
@@ -3275,7 +3275,7 @@
       ],
       "patronDe": "",
       "flexible": true,
-      "horasObjetivo": 1494.5,
+      "horasObjetivo": 1480.5,
       "franjasAjuste": [
        "manana",
        "tarde",
@@ -3297,7 +3297,7 @@
       "patron": [],
       "patronDe": "ta",
       "flexible": true,
-      "horasObjetivo": 1494.5,
+      "horasObjetivo": 1480.5,
       "franjasAjuste": [
        "manana",
        "tarde",
@@ -3319,7 +3319,7 @@
       "patron": [],
       "patronDe": "ta",
       "flexible": true,
-      "horasObjetivo": 1494.5,
+      "horasObjetivo": 1480.5,
       "franjasAjuste": [
        "manana",
        "tarde",
@@ -6930,7 +6930,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -7142,7 +7142,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -7164,7 +7164,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -7186,7 +7186,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -8035,7 +8035,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -8057,7 +8057,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -8079,7 +8079,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -32603,7 +32603,7 @@
     "sede": "malaga",
     "nombre": "Modelo 1 · día de 7 h 15 min",
     "fecha": "2026-12-06T10:48:24.801Z",
-    "nota": "Mañanas RM1 07:45-15:00 y RM2 08:00-15:15; tardes RT1 15:00-22:15 y RT2 15:45-23:00 (cada persona alterna RM1/RM2 y RT1/RT2 en semanas alternas); noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.494,5 h (las horas anuales configuradas para Málaga). Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 7 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
+    "nota": "Mañanas RM1 07:45-15:00 y RM2 08:00-15:15; tardes RT1 15:00-22:15 y RT2 15:45-23:00 (cada persona alterna RM1/RM2 y RT1/RT2 en semanas alternas); noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.480,5 h. Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 7 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
     "cfg": {
      "id": "malaga",
      "nombre": "Málaga",
@@ -32938,7 +32938,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -33158,7 +33158,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -33180,7 +33180,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -33784,7 +33784,7 @@
     "sede": "malaga",
     "nombre": "Modelo 2 · día de 7 h 30 min",
     "fecha": "2026-12-06T10:48:24.801Z",
-    "nota": "Mañana RM1 07:45-15:15; tarde RT1 15:00-22:30; noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.494,5 h (las horas anuales configuradas para Málaga). Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 13 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
+    "nota": "Mañana RM1 07:45-15:15; tarde RT1 15:00-22:30; noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.480,5 h. Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 13 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
     "cfg": {
      "id": "malaga",
      "nombre": "Málaga",
@@ -34103,7 +34103,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -34323,7 +34323,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -34345,7 +34345,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -34914,7 +34914,7 @@
     "sede": "malaga",
     "nombre": "Modelo 3 · día de 8 h",
     "fecha": "2026-12-06T10:48:24.801Z",
-    "nota": "Mañana RM1 07:30-15:30; tarde RT1 15:00-23:00; noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.494,5 h (las horas anuales configuradas para Málaga). Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 24 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
+    "nota": "Mañana RM1 07:30-15:30; tarde RT1 15:00-23:00; noche N 22:00-08:00. Reglas actuales: rotatorio de 3 semanas de mañana y 1 de tarde, 1 de cada 3 fines de semana, 14 noches de 10 h (22:00-08:00) en bloques 2-2-3, 1.480,5 h. Solo cambian el horario de los turnos de día y los días libres. Resultado del motor: unos 24 días de trabajo menos al año que con turnos de día de 7 h, con las mismas horas.",
     "cfg": {
      "id": "malaga",
      "nombre": "Málaga",
@@ -35233,7 +35233,7 @@
        ],
        "patronDe": "",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -35453,7 +35453,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
@@ -35475,7 +35475,7 @@
        "patron": [],
        "patronDe": "ta",
        "flexible": true,
-       "horasObjetivo": 1494.5,
+       "horasObjetivo": 1480.5,
        "franjasAjuste": [
         "manana",
         "tarde",
