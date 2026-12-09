@@ -494,3 +494,11 @@ body:has(#barra-guardar:not(:empty)) #principal { padding-bottom: 110px; }
 
 /* Cubierto pero por debajo del margen pedido (por cuartos de hora). */
 .cuadrante tfoot td.justo-margen, .horas-dia td.justo-margen { background: color-mix(in srgb, #FFE08A 45%, var(--panel2)); color: #7a5a00; font-weight: 700; }
+
+/* Ficha de un escenario (Escenarios y versiones, Nuevo horario) */
+.ficha-detalle > summary { font-weight: 600; }
+.ficha-escenario { margin: 6px 0 4px; max-width: 760px; white-space: normal; }
+.ficha-escenario h3 { margin: 12px 0 6px; font-size: .95rem; }
+.ficha-escenario .tabla-lista td, .ficha-escenario .tabla-lista th { white-space: nowrap; }
+.ficha-ciclo { max-height: 340px; margin-top: 6px; }
+.ficha-ciclo td, .ficha-ciclo th { padding: 2px 4px; text-align: center; }

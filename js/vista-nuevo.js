@@ -8,6 +8,8 @@ import { aplicarRotatorio } from './escenarios-plantilla.js';
 import { infracciones, puntuacion } from './puntuacion.js';
 import { equidad } from './equidad.js';
 import { mejorarReparto } from './mejorar.js';
+import { abrirEscenario } from './vista-escenarios.js';
+import { fichaEscenario } from './ficha-escenario.js';
 
 const PASOS = [
   { id: 'sede', titulo: 'Sede y año' },
@@ -20,6 +22,17 @@ const PASOS = [
 ];
 const pasoActual = () => Math.max(0, PASOS.findIndex(p => p.id === estado.sub));
 
+// Cuadrantes guardados como escenario en esta sede, para empezar el horario nuevo a partir de uno de ellos.
+function guardados(cfg) {
+  const lista = (estado.todo.escenarios || []).filter(e => e.sede === cfg.id).sort((a, b) => String(b.fecha || '').localeCompare(String(a.fecha || '')));
+  if (!lista.length) return '<p class="tenue" style="margin-top:14px">No hay cuadrantes guardados en esta sede. Se guardan en Escenarios y versiones.</p>';
+  return `<h3 style="margin-top:16px">Partir de un cuadrante guardado (${fmtNum(lista.length)})</h3>
+    <p class="tenue">Despliega cada uno para ver su descripción, sus turnos y el ciclo de cada grupo.</p>
+    ${lista.map(e => `<details class="ficha-detalle"><summary>${esc(e.nombre)}${cfg.escenarioAbierto === e.id ? ' <span class="pildora si">abierto</span>' : ''}</summary>
+      ${fichaEscenario(e)}
+      <div class="fila-acciones" style="margin-top:8px">${cfg.escenarioAbierto === e.id ? '<span class="tenue">Es el que tienes abierto ahora.</span>' : `<button type="button" class="btn primario mini" data-nv-escenario="${esc(e.id)}">Partir de «${esc(e.nombre)}»</button>`}</div></details>`).join('')}`;
+}
+
 function pasoSede(cfg) {
   return `<section class="panel"><h2>¿Para qué sede y año?</h2>
     <p class="tenue">Cada sede tiene su propio cuadrante. Lo que cambies en una no toca a la otra.</p>
@@ -30,6 +43,7 @@ function pasoSede(cfg) {
     </div>
     <div class="banda" style="margin-top:14px">Estás preparando <b>${esc(cfg.nombre)} ${esc(cfg.anio)}</b>. Cada sede tiene su horario propio: cuando acabes esta, elige la otra arriba y repite los pasos. Para no hacerlo dos veces, copia lo que ya tengas de la otra sede:
       <div class="fila-acciones" style="margin-top:8px"><button type="button" class="btn" data-accion="copiar-sede">Copiar a ${esc(cfg.nombre)} lo de ${esc(estado.todo.sedes.filter(s => s.id !== cfg.id).map(s => s.nombre).join(' o ') || 'otra sede')}…</button></div></div>
+    ${guardados(cfg)}
     <p class="tenue" style="margin-top:12px">¿Quieres empezar de cero? <button type="button" class="enlace" data-accion="partida-sede">Volver a los valores de partida de ${esc(cfg.nombre)}</button> (se puede deshacer con Ctrl+Z).</p>
   </section>`;
 }
@@ -111,6 +125,7 @@ export function eventosNuevo(raiz, repintar) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.nvIr) { location.hash = `#nuevo/${b.dataset.nvIr}`; return; }
     if (b.dataset.nvSede) { ponerSede(b.dataset.nvSede); return repintar(); }
+    if (b.dataset.nvEscenario) { if (await abrirEscenario(b.dataset.nvEscenario)) repintar(); return; }
     if (b.dataset.nvRotatorio) {
       try {
         const { grupo } = aplicarRotatorio(estado.cfg, b.dataset.nvRotatorio);

@@ -6,6 +6,7 @@
 import { estado, esc, fmtNum, fmtFecha, cambiado, avisar, confirmar, modal, api, clonar, completar, resultadoDe, resumenCambios, nuevoId } from './nucleo.js';
 import { infracciones, puntuacion } from './puntuacion.js';
 import { PLANTILLAS_ESCENARIO, TURNOS_DOS_LINEAS } from './escenarios-plantilla.js';
+import { fichaEscenario } from './ficha-escenario.js';
 
 const MAX_ESCENARIOS = 8;
 let versiones = undefined;   // undefined = sin consultar; [] = ninguna
@@ -74,7 +75,8 @@ export function pintarEscenarios(raiz, repintar) {
     <section class="panel"><h2>Escenarios de ${esc(cfg.nombre)} (${fmtNum(esc_.length)} de ${MAX_ESCENARIOS})</h2>
       ${esc_.length ? `<div class="tabla-caja" style="max-height:none"><table class="tabla-lista"><thead><tr><th scope="col">Escenario</th><th scope="col">Guardado</th><th scope="col" class="num">Personas</th><th scope="col">Puntuación (duro · medio · blando)</th><th scope="col"></th></tr></thead><tbody>
         ${esc_.map(e => { const r = resumenEscenario(e), abierto = cfg.escenarioAbierto === e.id; return `<tr${abierto ? ' class="fila-abierta"' : ''}>
-          <td><b>${esc(e.nombre)}</b>${abierto ? ` <span class="pildora si">abierto${cambiosEsc(e) ? ', con cambios sin guardar' : ''}</span>` : ''}${e.nota ? `<br><span class="tenue">${esc(e.nota)}</span>` : ''}${r.mejora ? '<br><span class="pildora">con mejora del reparto</span>' : ''}</td>
+          <td><b>${esc(e.nombre)}</b>${abierto ? ` <span class="pildora si">abierto${cambiosEsc(e) ? ', con cambios sin guardar' : ''}</span>` : ''}${r.mejora ? '<br><span class="pildora">con mejora del reparto</span>' : ''}
+          <details class="ficha-detalle"><summary>Descripción y turnos</summary>${fichaEscenario(e)}</details></td>
           <td>${esc(fechaHora(e.fecha))}</td><td class="num">${fmtNum(r.personas)}</td>
           <td>${fmtNum(-r.punt.duro || 0)} · ${fmtNum(-r.punt.medio || 0)} · ${fmtNum(-r.punt.blando || 0)}</td>
           <td class="num"><span class="fila-acciones" style="margin:0;justify-content:flex-end">
